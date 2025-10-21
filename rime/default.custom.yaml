@@ -1,0 +1,4 @@
+patch:
+  schema_list:
+    - schema: rime_ice # 雾凇拼音（全拼）
+  "menu/page_size": 9 # 字段名加不加双引号都可以
